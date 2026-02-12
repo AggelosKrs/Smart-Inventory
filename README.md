@@ -1,4 +1,5 @@
 #📦 Smart Inventory Manager
+
 A robust Desktop Application for inventory management built with Java Swing and MySQL. This project demonstrates full CRUD (Create, Read, Update, Delete) operations, database connectivity via JDBC, and a dynamic user interface.
 
 🚀 Features
